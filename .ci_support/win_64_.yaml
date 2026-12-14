@@ -9,6 +9,6 @@ cxx_compiler:
 cxx_compiler_version:
 - '2022'
 soapysdr:
-- '0.8'
+- '0.9'
 target_platform:
 - win-64
